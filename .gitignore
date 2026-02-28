@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+Thumbs.db
+*.egg-info/
+.venv/
+venv/
+env/
+examples/
